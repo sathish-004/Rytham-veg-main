@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <url>
+    <loc>https://rythamveg.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/order-cta-banner.jpg</image:loc>
+      <image:title>Traditional South Indian Pure Vegetarian Feast - Rytham Pure Veg Toronto</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/gallery%20-%20imgs/Rava%20Dosa.png</image:loc>
+      <image:title>Rava Dosa - Rytham Pure Veg Scarborough</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/gallery%20-%20imgs/Veg%20Briyani.png</image:loc>
+      <image:title>Veg Dum Biriyani - Rytham Pure Veg Toronto</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/gallery%20-%20imgs/mini-idli.jpeg</image:loc>
+      <image:title>Mini Ghee Sambar Idly - Rytham Pure Veg</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/rytham-tamil-calligraphy.jpg</image:loc>
+      <image:title>Rytham Pure Veg Tamil Calligraphy Logo</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://rythamveg.com/menus</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/gallery%20-%20imgs/SET%20DOSA%20VADA%20CURRY.png</image:loc>
+      <image:title>Set Dosa with Vadacurry - Rytham Pure Veg Menu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/gallery%20-%20imgs/KARUPPU%20KAVUNI%20HALWA.jpg</image:loc>
+      <image:title>Karuppu Kavuni Halwa - Rytham Pure Veg Dessert</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rythamveg.com/assets/images/gallery%20-%20imgs/MADRAS%20FILTER%20COFFEE.png</image:loc>
+      <image:title>Madras Filter Coffee - Rytham Pure Veg</image:title>
+    </image:image>
+  </url>
+
+</urlset>
